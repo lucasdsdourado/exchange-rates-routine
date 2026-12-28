@@ -1,6 +1,6 @@
 # USD Exchange Rates
 
-Last run: 2026-12-25 14:07:20 UTC
+Last run: 2026-12-28 14:07:25 UTC
 
 | Currency | Rate (per 1 USD) | Date |
 |----------|------------------|------|
